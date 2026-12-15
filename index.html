@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>飆股雷達 2026-12-12</title>
+<title>飆股雷達 2026-12-15</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0c0f;--surface:#111418;--surface2:#181c22;--border:#222830;--accent:#f0b429;--text:#e2e8f0;--muted:#718096;}
@@ -41,7 +41,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 <body>
 <header>
   <div class="logo">🎯 飆股雷達</div>
-  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-12（週六） • 0 檔</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-15（週二） • 4 檔</div>
 </header>
 <main>
 <div class="filter-panel">
@@ -115,7 +115,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 </main>
 
 <script>
-const ALL = [];
+const ALL = [{"code": "3685", "name": "元創精密", "price": 37.4, "chg": 6.25, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 35.2, "prev_vol": 3885879, "volume": 4831744, "avg_price_5d": 34.2, "upper_shadow_pct": 1.07, "vol_ma5": 3752816.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "6423", "name": "億而得", "price": 101.0, "chg": 9.78, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 92.0, "prev_vol": 955554, "volume": 1053597, "avg_price_5d": 79.1, "upper_shadow_pct": 0.0, "vol_ma5": 248755.0, "ma20_trend": "下彎", "consolidation_days": 0}, {"code": "6865", "name": "偉康科技", "price": 50.3, "chg": 8.17, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 46.5, "prev_vol": 378168, "volume": 735610, "avg_price_5d": 43.0, "upper_shadow_pct": 1.59, "vol_ma5": 918994.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "8272", "name": "全景軟體", "price": 138.0, "chg": 9.96, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 125.5, "prev_vol": 1344128, "volume": 1438112, "avg_price_5d": 117.0, "upper_shadow_pct": 0.0, "vol_ma5": 1345048.0, "ma20_trend": "震盪", "consolidation_days": 0}];
 let sKey='score', sDir=-1, actSigs=new Set();
 
 function getFiltered() {
