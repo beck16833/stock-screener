@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>飆股雷達 2026-12-16</title>
+<title>飆股雷達 2026-12-17</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0c0f;--surface:#111418;--surface2:#181c22;--border:#222830;--accent:#f0b429;--text:#e2e8f0;--muted:#718096;}
@@ -41,7 +41,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 <body>
 <header>
   <div class="logo">🎯 飆股雷達</div>
-  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-16（週三） • 0 檔</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-17（週四） • 6 檔</div>
 </header>
 <main>
 <div class="filter-panel">
@@ -115,7 +115,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 </main>
 
 <script>
-const ALL = [];
+const ALL = [{"code": "3685", "name": "元創精密", "price": 38.3, "chg": 1.59, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 37.7, "prev_vol": 4632682, "volume": 4985040, "avg_price_5d": 36.0, "upper_shadow_pct": 0.91, "vol_ma5": 4325003.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "5321", "name": "美而快", "price": 47.1, "chg": 9.03, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 43.2, "prev_vol": 400349, "volume": 505415, "avg_price_5d": 43.4, "upper_shadow_pct": 0.53, "vol_ma5": 495659.0, "ma20_trend": "下彎", "consolidation_days": 0}, {"code": "6670", "name": "復盛應用", "price": 288.0, "chg": 3.04, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 279.5, "prev_vol": 218066, "volume": 604636, "avg_price_5d": 279.0, "upper_shadow_pct": 0.0, "vol_ma5": 217933.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "9914", "name": "美利達", "price": 61.3, "chg": 7.36, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 57.1, "prev_vol": 588353, "volume": 1160338, "avg_price_5d": 58.4, "upper_shadow_pct": 1.79, "vol_ma5": 656537.0, "ma20_trend": "下彎", "consolidation_days": 0}, {"code": "9921", "name": "巨大", "price": 84.9, "chg": 9.97, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 77.2, "prev_vol": 607348, "volume": 696914, "avg_price_5d": 78.1, "upper_shadow_pct": 0.0, "vol_ma5": 489925.0, "ma20_trend": "下彎", "consolidation_days": 1}, {"code": "6472", "name": "保瑞", "price": 339.0, "chg": 7.62, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 315.0, "prev_vol": 1714087, "volume": 2118188, "avg_price_5d": 310.9, "upper_shadow_pct": 2.21, "vol_ma5": 1551225.0, "ma20_trend": "下彎", "consolidation_days": 0}];
 let sKey='score', sDir=-1, actSigs=new Set();
 
 function getFiltered() {
