@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>飆股雷達 2026-12-21</title>
+<title>飆股雷達 2026-12-22</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0c0f;--surface:#111418;--surface2:#181c22;--border:#222830;--accent:#f0b429;--text:#e2e8f0;--muted:#718096;}
@@ -41,7 +41,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 <body>
 <header>
   <div class="logo">🎯 飆股雷達</div>
-  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-21（週一） • 0 檔</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-22（週二） • 5 檔</div>
 </header>
 <main>
 <div class="filter-panel">
@@ -115,7 +115,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 </main>
 
 <script>
-const ALL = [];
+const ALL = [{"code": "8473", "name": "山林水", "price": 36.0, "chg": 5.26, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 34.2, "prev_vol": 240886, "volume": 971948, "avg_price_5d": 33.2, "upper_shadow_pct": 2.5, "vol_ma5": 371866.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "6690", "name": "安碁資訊", "price": 375.0, "chg": 2.46, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 366.0, "prev_vol": 5236425, "volume": 9064336, "avg_price_5d": 341.3, "upper_shadow_pct": 4.13, "vol_ma5": 6174258.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "1563", "name": "巧新", "price": 55.7, "chg": 7.12, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 52.0, "prev_vol": 305387, "volume": 1060362, "avg_price_5d": 51.2, "upper_shadow_pct": 2.69, "vol_ma5": 247488.0, "ma20_trend": "下彎", "consolidation_days": 0}, {"code": "6865", "name": "偉康科技", "price": 60.1, "chg": 9.87, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 54.7, "prev_vol": 374834, "volume": 1693268, "avg_price_5d": 48.2, "upper_shadow_pct": 0.0, "vol_ma5": 334431.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "8272", "name": "全景軟體", "price": 200.5, "chg": 9.86, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 182.5, "prev_vol": 281556, "volume": 1126864, "avg_price_5d": 153.6, "upper_shadow_pct": 0.0, "vol_ma5": 1951239.0, "ma20_trend": "上彎", "consolidation_days": 0}];
 let sKey='score', sDir=-1, actSigs=new Set();
 
 function getFiltered() {
