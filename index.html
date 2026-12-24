@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>飆股雷達 2026-12-23</title>
+<title>飆股雷達 2026-12-24</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0c0f;--surface:#111418;--surface2:#181c22;--border:#222830;--accent:#f0b429;--text:#e2e8f0;--muted:#718096;}
@@ -41,7 +41,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 <body>
 <header>
   <div class="logo">🎯 飆股雷達</div>
-  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-23（週三） • 6 檔</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-24（週四） • 3 檔</div>
 </header>
 <main>
 <div class="filter-panel">
@@ -115,7 +115,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 </main>
 
 <script>
-const ALL = [{"code": "9802", "name": "鈺齊-KY", "price": 64.8, "chg": 8.36, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 59.8, "prev_vol": 160796, "volume": 1038505, "avg_price_5d": 58.3, "upper_shadow_pct": 1.39, "vol_ma5": 190078.0, "ma20_trend": "震盪", "consolidation_days": 1}, {"code": "6690", "name": "安碁資訊", "price": 396.0, "chg": 5.6, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 375.0, "prev_vol": 9064336, "volume": 12439418, "avg_price_5d": 347.3, "upper_shadow_pct": 2.9, "vol_ma5": 7707833.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "6123", "name": "上奇", "price": 40.7, "chg": 0.99, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 40.3, "prev_vol": 198609, "volume": 531883, "avg_price_5d": 39.5, "upper_shadow_pct": 5.28, "vol_ma5": 106698.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "6472", "name": "保瑞", "price": 372.0, "chg": 4.64, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 355.5, "prev_vol": 858811, "volume": 2453415, "avg_price_5d": 338.5, "upper_shadow_pct": 2.69, "vol_ma5": 1458450.0, "ma20_trend": "震盪", "consolidation_days": 2}, {"code": "6446", "name": "藥華藥", "price": 1445.0, "chg": 9.06, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 1325.0, "prev_vol": 2787962, "volume": 11160169, "avg_price_5d": 1264.0, "upper_shadow_pct": 0.69, "vol_ma5": 2152004.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "6423", "name": "億而得", "price": 120.0, "chg": 7.14, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 112.0, "prev_vol": 970852, "volume": 1058792, "avg_price_5d": 106.6, "upper_shadow_pct": 1.67, "vol_ma5": 947039.0, "ma20_trend": "上彎", "consolidation_days": 0}];
+const ALL = [{"code": "6763", "name": "綠界科技", "price": 37.9, "chg": 9.87, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 34.5, "prev_vol": 755561, "volume": 804972, "avg_price_5d": 33.3, "upper_shadow_pct": 0.0, "vol_ma5": 420719.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "9802", "name": "鈺齊-KY", "price": 69.0, "chg": 6.48, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 64.8, "prev_vol": 1038505, "volume": 1448989, "avg_price_5d": 60.0, "upper_shadow_pct": 2.32, "vol_ma5": 371791.0, "ma20_trend": "震盪", "consolidation_days": 2}, {"code": "6865", "name": "偉康科技", "price": 72.7, "chg": 9.98, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 66.1, "prev_vol": 557785, "volume": 867328, "avg_price_5d": 55.6, "upper_shadow_pct": 0.0, "vol_ma5": 642531.0, "ma20_trend": "上彎", "consolidation_days": 0}];
 let sKey='score', sDir=-1, actSigs=new Set();
 
 function getFiltered() {
