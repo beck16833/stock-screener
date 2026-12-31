@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>飆股雷達 2026-12-30</title>
+<title>飆股雷達 2026-12-31</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0c0f;--surface:#111418;--surface2:#181c22;--border:#222830;--accent:#f0b429;--text:#e2e8f0;--muted:#718096;}
@@ -41,7 +41,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 <body>
 <header>
   <div class="logo">🎯 飆股雷達</div>
-  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-30（週三） • 5 檔</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">2026-12-31（週四） • 3 檔</div>
 </header>
 <main>
 <div class="filter-panel">
@@ -115,7 +115,7 @@ td{padding:10px;border-bottom:1px solid rgba(34,40,48,.6)}
 </main>
 
 <script>
-const ALL = [{"code": "8044", "name": "網家", "price": 20.8, "chg": 2.98, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 20.1, "prev_vol": 187574, "volume": 631399, "avg_price_5d": 20.1, "upper_shadow_pct": 3.61, "vol_ma5": 147809.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "6763", "name": "綠界科技", "price": 38.4, "chg": 2.54, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 37.4, "prev_vol": 860906, "volume": 1202827, "avg_price_5d": 35.8, "upper_shadow_pct": 3.78, "vol_ma5": 1031228.0, "ma20_trend": "上彎", "consolidation_days": 1}, {"code": "8454", "name": "富邦媒", "price": 233.5, "chg": 4.71, "score": 100, "signals": ["型態", "籌碼", "趨勢"], "entry": "強勢上漲", "prev_close": 223.0, "prev_vol": 829630, "volume": 3265374, "avg_price_5d": 217.9, "upper_shadow_pct": 4.93, "vol_ma5": 604942.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "8478", "name": "東哥遊艇", "price": 131.0, "chg": 1.55, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 129.0, "prev_vol": 113725, "volume": 627522, "avg_price_5d": 121.1, "upper_shadow_pct": 3.05, "vol_ma5": 265058.0, "ma20_trend": "上彎", "consolidation_days": 2}, {"code": "6811", "name": "宏碁資訊", "price": 316.0, "chg": 7.48, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 294.0, "prev_vol": 2707638, "volume": 5832473, "avg_price_5d": 280.1, "upper_shadow_pct": 1.27, "vol_ma5": 2446705.0, "ma20_trend": "上彎", "consolidation_days": 0}];
+const ALL = [{"code": "6689", "name": "伊雲谷", "price": 76.4, "chg": 9.93, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 69.5, "prev_vol": 2871189, "volume": 6033553, "avg_price_5d": 65.1, "upper_shadow_pct": 0.0, "vol_ma5": 1530645.0, "ma20_trend": "震盪", "consolidation_days": 0}, {"code": "6865", "name": "偉康科技", "price": 76.6, "chg": 9.9, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 69.7, "prev_vol": 814187, "volume": 1275646, "avg_price_5d": 67.5, "upper_shadow_pct": 0.0, "vol_ma5": 1539486.0, "ma20_trend": "上彎", "consolidation_days": 0}, {"code": "8272", "name": "全景軟體", "price": 269.5, "chg": 7.58, "score": 100, "signals": ["型態", "籌碼", "趨勢", "題材"], "entry": "題材熱股", "prev_close": 250.5, "prev_vol": 696014, "volume": 1101341, "avg_price_5d": 225.6, "upper_shadow_pct": 0.0, "vol_ma5": 1304777.0, "ma20_trend": "上彎", "consolidation_days": 0}];
 let sKey='score', sDir=-1, actSigs=new Set();
 
 function getFiltered() {
